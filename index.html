@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎄 Merry Christmas Sohini</title>
+    <<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Merry Christmas Sohini 🎄</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Poppins:wght@300;400;600&display=swap');
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            height: 100vh;
+            overflow: hidden;
+            background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 50%, #fecfef 100%);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: #2c3e50;
+            position: relative;
+        }
+
+        /* Snow effect */
+        .snow {
+            position: absolute;
+            top: -10px;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 1;
+        }
+
+        .snowflake {
+            position: absolute;
+            color: #e74c3c;
+            font-size: 1em;
+            animation: fall linear infinite;
+        }
+
+        @keyframes fall {
+            to {
+                transform: translateY(100vh) rotate(360deg);
+            }
+        }
+
+        /* Container */
+        .container {
+            text-align: center;
+            z-index: 10;
+            max-width: 800px;
+            padding: 20px;
+        }
+
+        /* Christmas decorations */
+        .stars {
+            position: absolute;
+            top: 10%;
+            left: 50%;
+            transform: translateX(-50%);
+            font-size: 2.5em;
+            animation: twinkle 2s infinite;
+            z-index: 5;
+        }
+
+        @keyframes twinkle {
+            0%, 100% { opacity: 0.7; transform: translateX(-50%) scale(1); }
+            50% { opacity: 1; transform: translateX(-50%) scale(1.1); }
+        }
+
+        h1 {
+            font-size: 2.8em;
+            margin-bottom: 10px;
+            font-weight: 600;
+            opacity: 0;
+            color: #2c3e50;
+        }
+
+        .name {
+            font-family: 'Dancing Script', cursive;
+            font-size: 4em;
+            font-weight: 700;
+            color: #e74c3c;
+            margin-bottom: 40px;
+            opacity: 0;
+            transform: scale(0);
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .letter {
+            background: rgba(255,255,255,0.95);
+            backdrop-filter: blur(15px);
+            border-radius: 25px;
+            padding: 40px;
+            max-width: 650px;
+            margin: 0 auto 30px;
+            border: 2px solid rgba(231, 76, 60, 0.3);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+            line-height: 1.7;
+            font-size: 1.2em;
+            white-space: pre-line;
+            opacity: 0;
+            transform: translateY(60px);
+            position: relative;
+        }
+
+        .letter::before {
+            content: '✉️';
+            position: absolute;
+            top: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            font-size: 2em;
+            background: linear-gradient(45deg, #e74c3c, #f39c12);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .from-biku {
+            font-family: 'Dancing Script', cursive;
+            font-size: 2em;
+            font-weight: 700;
+            color: #e74c3c;
+            margin-top: 20px;
+            opacity: 0;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.3);
+        }
+
+        /* Typing animation */
+        .typing {
+            border-right: 4px solid #e74c3c;
+            white-space: nowrap;
+            overflow: hidden;
+            animation: typing 3.5s steps(40, end), blink-caret 0.75s step-end infinite;
+        }
+
+        @keyframes typing {
+            from { width: 0; }
+            to { width: 100%; }
+        }
+
+        @keyframes blink-caret {
+            from, to { border-color: transparent; }
+            50% { border-color: #e74c3c; }
+        }
+
+        /* Cinematic popup */
+        .name.cinematic {
+            animation: cinematicPop 2s cubic-bezier(0.68, -0.55, 0.265, 1.55) forwards;
+        }
+
+        @keyframes cinematicPop {
+            0% {
+                opacity: 0;
+                transform: scale(0) rotate(-180deg);
+            }
+            50% {
+                opacity: 1;
+                transform: scale(1.3) rotate(10deg);
+            }
+            70% {
+                transform: scale(0.95) rotate(-5deg);
+            }
+            100% {
+                opacity: 1;
+                transform: scale(1) rotate(0deg);
+            }
+        }
+
+        /* Letter slide up */
+        .letter.slideUp {
+            animation: slideUp 2s ease-out forwards;
+        }
+
+        @keyframes slideUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Biku fade in */
+        .from-biku.fadeIn {
+            animation: fadeInScale 1.5s ease-out forwards;
+        }
+
+        @keyframes fadeInScale {
+            0% {
+                opacity: 0;
+                transform: scale(0.5);
+            }
+            70% {
+                transform: scale(1.05);
+            }
+            100% {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            h1 { font-size: 2.2em; }
+            .name { font-size: 3em; }
+            .letter { font-size: 1.1em; padding: 30px 20px; }
+            .from-biku { font-size: 1.6em; }
+        }
+    </style>
+</head>
+<body>
+    <!-- Snowflakes & Stars -->
+    <div class="snow" id="snow"></div>
+    <div class="stars">⭐🎄✨</div>
+
+    <div class="container">
+        <h1 id="greeting" class="typing">Wishing Merry Christmas to</h1>
+        <div id="name" class="name">SOHINI DAS</div>
+        <div id="letter" class="letter">
+Hey Sohini, 
+Merry Christmas! 🎄 
+I just wanted to take a moment to say how lucky I feel to have you in my life. You've always been more than a friend to me—you're someone I can truly call my best friend, the one I can talk to about anything. 
+I hope this Christmas brings you all the happiness, peace, and smiles you deserve.
+Have a wonderful Christmas, Sohini. Stay happy, stay amazing, and never stop being the wonderful person you are.
+        </div>
+        <div id="signature" class="from-biku">[from BIKU]</div>
+    </div>
+
+    <script>
+        // Create magical snowflakes
+        function createSnowflakes() {
+            const snow = document.getElementById('snow');
+            const snowflakeCount = 120;
+            
+            for (let i = 0; i < snowflakeCount; i++) {
+                const snowflake = document.createElement('div');
+                snowflake.classList.add('snowflake');
+                snowflake.innerHTML = ['❄️','⭐','🎄'][Math.floor(Math.random()*3)];
+                snowflake.style.left = Math.random() * 100 + '%';
+                snowflake.style.animationDuration = (Math.random() * 4 + 3) + 's';
+                snowflake.style.animationDelay = Math.random() * 3 + 's';
+                snowflake.style.opacity = Math.random() * 0.8 + 0.2;
+                snowflake.style.fontSize = (Math.random() * 0.6 + 0.4) + 'em';
+                snow.appendChild(snowflake);
+            }
+        }
+
+        // Perfect sequential animations
+        window.addEventListener('load', () => {
+            createSnowflakes();
+            
+            // Step 1: Typing complete (CSS handles it)
+            setTimeout(() => {
+                // Step 2: SOHINI DAS cinematic popup
+                document.getElementById('name').classList.add('cinematic');
+            }, 3800);
+
+            setTimeout(() => {
+                // Step 3: Letter appears
+                document.getElementById('letter').classList.add('slideUp');
+            }, 6200);
+
+            setTimeout(() => {
+                // Step 4: [from BIKU] signature
+                document.getElementById('signature').classList.add('fadeIn');
+                // Remove typing cursor
+                document.getElementById('greeting').style.borderRight = 'none';
+            }, 9000);
+
+            // Add heart particles at the end
+            setTimeout(() => {
+                createHearts();
+            }, 11000);
+        });
+
+        // Bonus heart effect
+        function createHearts() {
+            for (let i = 0; i < 20; i++) {
+                setTimeout(() => {
+                    const heart = document.createElement('div');
+                    heart.innerHTML = '💖';
+                    heart.style.position = 'fixed';
+                    heart.style.left = Math.random() * 100 + 'vw';
+                    heart.style.top = '90vh';
+                    heart.style.fontSize = '1.5em';
+                    heart.style.pointerEvents = 'none';
+                    heart.style.zIndex = '1000';
+                    heart.style.animation = 'fall 3s linear forwards';
+                    document.body.appendChild(heart);
+                    
+                    setTimeout(() => heart.remove(), 3000);
+                }, i * 100);
+            }
+        }
+    </script>
+</body>
+</html>>
+</head>
+</html>
